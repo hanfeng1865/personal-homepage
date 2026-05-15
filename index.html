@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>张明远 - 全栈开发者</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">ZMY</a>
+            <ul class="nav-links">
+                <li><a href="#about">关于</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#journey">生财之路</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-avatar">
+                <div class="avatar-placeholder">ZMY</div>
+            </div>
+            <p class="hero-greeting">👋 你好，我是</p>
+            <h1 class="hero-name">张明远</h1>
+            <p class="hero-title">全栈开发者 · 终身学习者 · 生财探索者</p>
+            <p class="hero-desc">用代码构建产品，用产品创造价值。<br>目前专注于独立开发与商业思维的学习成长。</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">查看项目</a>
+                <a href="#contact" class="btn btn-outline">联系我</a>
+            </div>
+            <div class="hero-social">
+                <a href="https://github.com" target="_blank" class="social-link" title="GitHub">
+                    <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+                <a href="https://twitter.com" target="_blank" class="social-link" title="Twitter">
+                    <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="https://juejin.cn" target="_blank" class="social-link" title="掘金">
+                    <svg viewBox="0 0 24 24"><text x="3" y="18" font-size="16" font-weight="700" fill="currentColor">掘</text></svg>
+                </a>
+                <a href="mailto:mingyuan@example.com" class="social-link" title="Email">
+                    <svg viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+                </a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+        </a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>我是一名拥有 <strong>5 年经验</strong>的全栈开发者，擅长用技术解决实际问题。</p>
+                    <p>从后端到前端，从数据库到云部署，我喜欢把控产品的每一个环节。工作之余，我热衷于探索技术商业化，正在学习产品思维与商业变现——也就是「<strong>生财</strong>」之道。</p>
+                    <p>我相信：<em>写好代码是基本功，用代码创造价值才是终极目标。</em></p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">年开发经验</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">完成项目</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10k+</span>
+                            <span class="stat-label">技术博客阅读</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <h3>📚 目前在做</h3>
+                    <ul>
+                        <li>🚀 探索 AI + SaaS 独立产品</li>
+                        <li>💰 研究生财有术的商业方法论</li>
+                        <li>✍️ 每周输出一篇技术/商业思考</li>
+                        <li>🏋️ 坚持健身，保持精力充沛</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">技术栈</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>🖥️ 前端</h3>
+                    <div class="skill-tags">
+                        <span>React</span><span>Vue</span><span>TypeScript</span>
+                        <span>Next.js</span><span>Tailwind CSS</span><span>Webpack</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>⚙️ 后端</h3>
+                    <div class="skill-tags">
+                        <span>Node.js</span><span>Python</span><span>Go</span>
+                        <span>PostgreSQL</span><span>Redis</span><span>GraphQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>☁️ DevOps</h3>
+                    <div class="skill-tags">
+                        <span>Docker</span><span>AWS</span><span>CI/CD</span>
+                        <span>Nginx</span><span>Linux</span><span>Vercel</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>🤖 AI / 工具</h3>
+                    <div class="skill-tags">
+                        <span>OpenAI API</span><span>LangChain</span><span>RAG</span>
+                        <span>Cursor</span><span>Figma</span><span>Notion</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">精选项目</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">🚢</div>
+                    <h3>DevShip</h3>
+                    <p>一款帮助独立开发者快速搭建 SaaS 的脚手架工具，集成了支付、认证、数据分析等模块。</p>
+                    <div class="project-tags">
+                        <span>Next.js</span><span>Prisma</span><span>Stripe</span>
+                    </div>
+                    <a href="#" class="project-link">了解更多 →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">📊</div>
+                    <h3>DataView</h3>
+                    <p>轻量级数据可视化平台，支持拖拽式图表创建，适合非技术团队快速搭建数据看板。</p>
+                    <div class="project-tags">
+                        <span>React</span><span>D3.js</span><span>Python</span>
+                    </div>
+                    <a href="#" class="project-link">了解更多 →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">🤖</div>
+                    <h3>ChatMind</h3>
+                    <p>基于大语言模型的智能知识库助手，支持私有知识库训练，提供精准的业务问答服务。</p>
+                    <div class="project-tags">
+                        <span>LLM</span><span>RAG</span><span>FastAPI</span>
+                    </div>
+                    <a href="#" class="project-link">了解更多 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey -->
+    <section id="journey" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">生财探索之路</h2>
+            <p class="journey-subtitle">从纯粹的技术人，到开始理解商业世界的运行逻辑</p>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 · 觉醒</span>
+                        <h3>发现「生财有术」</h3>
+                        <p>偶然加入生财有术社群，第一次意识到——原来技术之外，还有一个如此广阔的商业世界。开始疯狂汲取各种商业案例。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 · 探索</span>
+                        <h3>投入学习与尝试</h3>
+                        <p>系统学习产品定位、用户洞察、流量获取、变现模型。在业余时间尝试了 2 个小产品，虽未成功，但收获巨大。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025 · 实践</span>
+                        <h3>AI 时代的机遇</h3>
+                        <p>结合 AI 技术背景与生财方法论，正在构建一款面向独立开发者的工具产品。这一次，从需求挖掘到增长策略，都有了更清晰的认知。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2026 · 目标</span>
+                        <h3>实现产品盈利</h3>
+                        <p>今年的目标：打造一款 MRR $1,000+ 的产品。不追求一夜暴富，而是构建可持续的资产——这正是生财的核心思维。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <p class="contact-subtitle">如果你也在探索技术与商业的结合，欢迎交流</p>
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>邮箱</h3>
+                    <p>mingyuan@example.com</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🐦</div>
+                    <h3>Twitter / X</h3>
+                    <p>@mingyuan_dev</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>微信</h3>
+                    <p>mingyuan-dev</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📝</div>
+                    <h3>技术博客</h3>
+                    <p>blog.mingyuan.dev</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 张明远 · 用代码与商业思维，探索更大的世界</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
